@@ -1,0 +1,5 @@
+services:
+  lotter-server:
+    build: .
+    ports:
+      - '3200:3200'
